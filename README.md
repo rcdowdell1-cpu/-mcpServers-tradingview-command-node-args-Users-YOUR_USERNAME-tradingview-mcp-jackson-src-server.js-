@@ -1,0 +1,1 @@
+# -mcpServers-tradingview-command-node-args-Users-YOUR_USERNAME-tradingview-mcp-jackson-src-server.js-
