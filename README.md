@@ -2,8 +2,8 @@
 
 This repo holds a project-scoped `.mcp.json` that wires
 [Claude Code](https://docs.claude.com/en/docs/claude-code) to a local
-[`tradingview-mcp-jackson`](https://github.com/) server so Claude can query
-TradingView through MCP tool calls.
+[`LewisWJackson/tradingview-mcp-jackson`](https://github.com/LewisWJackson/tradingview-mcp-jackson)
+server so Claude can query TradingView through MCP tool calls.
 
 ## Prerequisites
 
@@ -11,7 +11,7 @@ TradingView through MCP tool calls.
 - Claude Code CLI (`claude --version`).
 - A local clone of `tradingview-mcp-jackson` with its dependencies installed:
   ```sh
-  git clone <jackson-tradingview-mcp-repo> ~/tradingview-mcp-jackson
+  git clone https://github.com/LewisWJackson/tradingview-mcp-jackson.git ~/tradingview-mcp-jackson
   cd ~/tradingview-mcp-jackson && npm install
   ```
 
