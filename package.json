@@ -1,0 +1,16 @@
+{
+  "name": "tv-health-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Health check for a locally configured TradingView MCP server",
+  "type": "module",
+  "bin": {
+    "tv-health-check": "./scripts/tv_health_check.mjs"
+  },
+  "scripts": {
+    "health-check": "node scripts/tv_health_check.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
